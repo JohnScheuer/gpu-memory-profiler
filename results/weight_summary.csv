@@ -1,0 +1,9 @@
+model,category,bytes,mb
+gpt2,ffn,113338368,108.087890625
+gpt2,embedding,78767616,75.11865234375
+gpt2,attention,56696832,54.0703125
+gpt2,layernorm,76800,0.0732421875
+gpt2-medium,ffn,402898944,384.234375
+gpt2-medium,attention,201523200,192.1875
+gpt2-medium,embedding,105023488,100.158203125
+gpt2-medium,layernorm,200704,0.19140625

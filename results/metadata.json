@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-07-14T05:39:30.941174+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2070",
+  "models": [
+    "gpt2",
+    "gpt2-medium"
+  ],
+  "prompt_lens": [
+    128,
+    512,
+    960
+  ],
+  "batch_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ]
+}
